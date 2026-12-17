@@ -1,0 +1,21 @@
+CropValor ANN Classification Report
+============================================================
+
+Model Version: V3
+Derived-label test accuracy: 93.41%
+Final training accuracy: 95.80%
+Final validation accuracy: 93.00%
+Accuracy gap: 2.80%
+Overfitting status: Low / acceptable
+
+                      precision    recall  f1-score   support
+
+             Biochar     0.9018    0.8937    0.8977       555
+        Biomass Fuel     0.8333    0.8333    0.8333        12
+Briquette Production     0.8712    0.8893    0.8801       289
+          Composting     0.9652    0.9646    0.9649      1467
+            Mulching     0.9079    0.9079    0.9079       304
+
+            accuracy                         0.9341      2627
+           macro avg     0.8959    0.8977    0.8968      2627
+        weighted avg     0.9342    0.9341    0.9342      2627

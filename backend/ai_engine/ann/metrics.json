@@ -1,0 +1,40 @@
+{
+    "model_version": "V3",
+    "test_accuracy": 0.9341454130186525,
+    "test_accuracy_percentage": 93.41,
+    "final_training_accuracy": 0.95798659324646,
+    "final_validation_accuracy": 0.9299581050872803,
+    "accuracy_gap": 0.028028488159179688,
+    "accuracy_gap_percentage": 2.8,
+    "final_training_loss": 0.16814744472503662,
+    "final_validation_loss": 0.24965961277484894,
+    "loss_gap": 0.08151216804981232,
+    "overfitting_status": "Low / acceptable",
+    "number_of_classes": 5,
+    "classes": [
+        "Biochar",
+        "Biomass Fuel",
+        "Briquette Production",
+        "Composting",
+        "Mulching"
+    ],
+    "input_features": [
+        "crop_type",
+        "residue_type",
+        "storage_available",
+        "transport_available",
+        "equipment_available",
+        "quantity_kg",
+        "moisture_pct",
+        "budget_inr",
+        "distance_km"
+    ],
+    "processed_input_size": 46,
+    "training_samples": 12258,
+    "validation_samples": 2627,
+    "testing_samples": 2627,
+    "original_derived_agreement": 0.19443809958885336,
+    "target_type": "decision_engine_derived",
+    "class_weights_used": false,
+    "data_leakage_features_used": false
+}

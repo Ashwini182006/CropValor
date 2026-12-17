@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">AgroResidue AI mark</title>
+  <circle cx="32" cy="32" r="30" fill="#F5F3E9"/>
+  <circle cx="32" cy="32" r="27.5" fill="none" stroke="#B7CBA8" stroke-width="1.5"/>
+  <path d="M32 46V27" fill="none" stroke="#153D2B" stroke-linecap="round" stroke-width="3"/>
+  <path d="M31 31C21 31 17 25 18 17c8 0 14 4 14 12" fill="#527C5B"/>
+  <path d="M33 27c0-9 5-14 14-14 1 9-4 15-14 16" fill="#153D2B"/>
+  <path d="M32 38c-7 0-11 3-14 8m14-4c7 0 11 2 14 5" fill="none" stroke="#527C5B" stroke-linecap="round" stroke-width="2.4"/>
+  <circle cx="47" cy="45" r="2.4" fill="#D6B36A"/>
+  <path d="M47 42v-4h4" fill="none" stroke="#D6B36A" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/>
+  <circle cx="52" cy="38" r="1.5" fill="#D6B36A"/>
+</svg>

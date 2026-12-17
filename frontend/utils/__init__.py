@@ -1,0 +1,1 @@
+"""CropValor frontend utils package."""

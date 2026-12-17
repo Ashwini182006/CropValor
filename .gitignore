@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded files
+uploads/
+uploaded_images/
+
+# Cache
+.pytest_cache/
+.mypy_cache/
+.streamlit/cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

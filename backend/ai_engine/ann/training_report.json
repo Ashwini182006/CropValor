@@ -1,0 +1,31 @@
+{
+    "dataset_size": 17512,
+    "train_size": 12258,
+    "validation_size": 2627,
+    "test_size": 2627,
+    "input_features": [
+        "crop_type",
+        "residue_type",
+        "storage_available",
+        "transport_available",
+        "equipment_available",
+        "quantity_kg",
+        "moisture_pct",
+        "budget_inr",
+        "distance_km"
+    ],
+    "target": "utilization_pathway",
+    "number_of_classes": 7,
+    "classes": [
+        "Animal Bedding",
+        "Biochar",
+        "Biomass Fuel",
+        "Briquette Production",
+        "Composting",
+        "Mulching",
+        "Pellet Production"
+    ],
+    "test_accuracy": 0.14350970688998857,
+    "test_accuracy_percentage": 14.350970688998856,
+    "test_loss": 2.110306978225708
+}
